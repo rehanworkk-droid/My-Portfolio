@@ -1,0 +1,179 @@
+/* ===== GLOBAL STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #f5f5f5;
+  background: linear-gradient(135deg, #0a0a0a, #121f3d);
+  line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+header {
+  background: rgba(0, 0, 0, 0.5);
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #00aaff;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f5f5f5;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00aaff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 50px;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.hero-text span {
+  color: #00aaff;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #00aaff;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #007acc;
+}
+
+.hero-img img {
+  width: 250px;
+  border-radius: 50%;
+  border: 3px solid #00aaff;
+}
+
+/* ===== ABOUT ===== */
+.about {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about h2 {
+  margin-bottom: 15px;
+  color: #00aaff;
+}
+
+/* ===== PROJECTS ===== */
+.projects {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.projects h2 {
+  color: #00aaff;
+  margin-bottom: 30px;
+}
+
+.project-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card {
+  background: #1c1c1c;
+  border-radius: 12px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 0 10px rgba(0, 170, 255, 0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #00aaff;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.card-btn:hover {
+  background: #007acc;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact h2 {
+  color: #00aaff;
+  margin-bottom: 15px;
+}
+
+.contact .btn {
+  margin-top: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a0a0a;
+  font-size: 0.9rem;
+  color: #aaa;
+}
